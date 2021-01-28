@@ -15,9 +15,9 @@ Create a model which accurately determines whether or not a customer will leave 
 * Encode the 15 categorical features using one-hot-encoding.
 * Combat the imbalanced distribution of the dependent feature (Churn- Yes/No) by creating two additional samples of the dataset and testing with a total of three datasets; original dataset, oversampled dataset, and undersampled dataset.
 * Apply PCA, LDA, and Kernel-PCA dimensionality reduction techniques to each of the sampling techniques.
-> * Determining the best value for n-components in PCA and Kernel-PCA by looping through values and testing with a logistic regression model.
+   - Determining the best value for n-components in PCA and Kernel-PCA by looping through values and testing with a logistic regression model.
 * Run classification models on each combination of sampling and dimensionality reduction techniques.
-> * Models used: Logistic Regression, Kernel SVM, k-NN, Decision Tree, and Random Forest Regression.
+   - Models used: Logistic Regression, Kernel SVM, k-NN, Decision Tree, and Random Forest Regression.
 * Compare the classification rates and confusion matrices, and find the highest k-Fold Cross Validation mean to determine the optimum model.
 
 ### Observations
